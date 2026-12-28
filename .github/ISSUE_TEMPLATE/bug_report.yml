@@ -1,0 +1,63 @@
+name: Signaler un bug
+description: Le plugin ne fait pas ce qu'il devrait.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce problème. **Ne colle jamais ton mot de passe ni un jeton de connexion** dans cette issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: Ce qui se passe
+      description: Décris le problème, et le message d'erreur exact s'il y en a un.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Dans Calibre, je sélectionne…
+        2. Je clique sur « Synchroniser avec Ludobase »
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce que tu attendais
+    validations:
+      required: true
+  - type: input
+    id: version-plugin
+    attributes:
+      label: Version du plugin
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: version-calibre
+    attributes:
+      label: Version de Calibre
+      placeholder: "8.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: systeme
+    attributes:
+      label: Système
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: bilan
+    attributes:
+      label: Bilan de synchronisation ou journal
+      description: Le détail de la boîte de dialogue, ou la sortie de `calibre-debug -g`. Retire toute donnée personnelle.
+      render: text
+ 
