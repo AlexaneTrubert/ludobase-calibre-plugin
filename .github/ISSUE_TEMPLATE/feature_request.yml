@@ -1,0 +1,29 @@
+name: Proposer une évolution
+description: Une idée pour améliorer le plugin.
+title: "[Évolution] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Le besoin
+      description: Quel problème veux-tu résoudre, ou quelle situation n'est pas couverte aujourd'hui ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ce que tu proposes
+      description: Comment imagines-tu que le plugin se comporte ?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées
+      description: Contournements actuels ou autres pistes.
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte
+      description: Capture d'écran, exemple de livre ou de colonne Calibre, lien utile.
