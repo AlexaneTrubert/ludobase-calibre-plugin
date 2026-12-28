@@ -12,6 +12,8 @@ class ActionLudobase(InterfaceAction):
     action_spec = ('Synchroniser avec Ludobase', None, 'Envoie vers Ludobase les statuts et pages lues', None)
 
     def genesis(self):
+        # `get_icons` est fourni par Calibre : il lit l'image dans l'archive du plugin.
+        self.qaction.setIcon(get_icons('images/icon.png', 'Ludobase'))  # noqa: F821
         self.qaction.triggered.connect(self.synchroniser)
 
     def _client(self):
